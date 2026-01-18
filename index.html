@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consultoría R&M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f7f9fc;
+      margin: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #002B5B, #B00000);
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+      position: relative;
+    }
+
+    header img {
+      width: 180px;
+      height: auto;
+      display: block;
+      margin: 0 auto 1rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    header h1 {
+      font-family: 'Merriweather', serif;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      padding: 1rem 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #002B5B;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #B00000;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      color: #002B5B;
+      font-family: 'Merriweather', serif;
+      margin-bottom: 1rem;
+    }
+
+    #nosotros {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    #nosotros img {
+      flex: 1 1 300px;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    #nosotros p {
+      flex: 1 1 300px;
+      text-align: justify;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    label {
+      font-weight: bold;
+      color: #002B5B;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-family: 'Poppins', sans-serif;
+      resize: vertical;
+    }
+
+    button {
+      background-color: #B00000;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      align-self: flex-start;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #002B5B;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #002B5B;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      margin-top: 3rem;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    /* Imagen de fondo decorativa */
+    body::before {
+      content: "";
+      background: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 350px;
+      z-index: -1;
+      opacity: 0.2;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      section {
+        margin: 1rem;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+  <script>
+    function mostrarMensaje(event) {
+      event.preventDefault();
+      window.location.href = "confirmacion.html";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <img src="https://images.unsplash.com/photo-1590650046871-92c887180603?auto=format&fit=crop&w=800&q=80" alt="Logo de R&M Consultoría">
+    <h1>R&M: Consultoría en Gestión por Procesos</h1>
+    <p>ISO 9001, 27001 y 19650 - RUC 206099845334</p>
+  </header>
+
+  <nav>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#Datosdelaempresa">Datos de la Empresa</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="nosotros">
+    <img src="https://images.unsplash.com/photo-1600880292089-90e6a7cdb21b?auto=format&fit=crop&w=900&q=80" alt="Equipo de consultoría trabajando">
+    <div>
+      <h2>¿Quiénes somos?</h2>
+      <p>Somos una empresa especializada en consultoría organizacional y mejora de procesos, con más de 15 años de experiencia en la implementación de sistemas de gestión bajo los estándares ISO 9001, 27001 y 19650. Nuestro equipo está conformado por consultores certificados comprometidos con la excelencia y la innovación.</p>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+      <li>Planeamiento estratégico</li>
+      <li>Optimización de procesos</li>
+      <li>Capacitación empresarial</li>
+      <li>Análisis financiero</li>
+      <li>Gestión de riesgos y cumplimiento normativo</li>
+    </ul>
+  </section>
+
+  <section id="Datosdelaempresa">
+    <h2>Ingrese los Datos de su Empresa</h2>
+    <form onsubmit="mostrarMensaje(event)">
+      <label for="nombreEmpresa">Nombre de la Empresa:</label>
+      <input type="text" id="nombreEmpresa" name="nombreEmpresa" placeholder="Ej: Consultora Andina SAC">
+
+      <label for="ruc">RUC:</label>
+      <input type="text" id="ruc" name="ruc" placeholder="Ej: 20123456789">
+
+      <label for="sector">Sector:</label>
+      <input type="text" id="sector" name="sector" placeholder="Ej: Industrial, Servicios, Educación...">
+
+      <label for="descripcion">Descripción:</label>
+      <textarea id="descripcion" name="descripcion" rows="4" placeholder="Describa brevemente las actividades de su empresa..."></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Ej: Carlos López">
+
+      <label for="correo">Correo Electrónico:</label>
+      <input type="email" id="correo" name="correo" placeholder="Ej: contacto@empresa.com">
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escriba su mensaje aquí..."></textarea>
+
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Consultoría R&M. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
